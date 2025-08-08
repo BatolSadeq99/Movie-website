@@ -1,0 +1,22 @@
+/* This file contains CSS that cannot be easily converted to Tailwind utility classes. */
+
+/* Custom scrollbar styling */
+body::-webkit-scrollbar {
+  width: 0.5rem;
+  background-color: #020307;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #ff2c1f;
+  border-radius: 5rem;
+}
+
+/* On mobile, when the header has a shadow, the navbar links should be a dark color. */
+.shadow .navbar a {
+  color: #020307;
+}
+
+/* On mobile, when the header has a shadow, the menu icon should be a dark color. */
+.shadow #menu-icon {
+  color: #020307;
+}
